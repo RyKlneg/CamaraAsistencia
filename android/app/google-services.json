@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769158742078",
+    "project_id": "alumnosasistencia",
+    "storage_bucket": "alumnosasistencia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769158742078:android:d843919006fd0131c8d16f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV6gYmmp_nIlNY2QRWe7tPPfpCLNhtryc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
